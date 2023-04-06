@@ -165,3 +165,4 @@ public class UserServiceImpl implements UserDetailsService {
         log.info("User increaseSEQ [{}] ", activeUser.getUsername());
 
 ```
+![image](https://user-images.githubusercontent.com/49774897/230396752-3ef434ea-8e59-4e14-83dc-baa13e769a5c.png)
