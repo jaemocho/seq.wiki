@@ -166,3 +166,32 @@ public class UserServiceImpl implements UserDetailsService {
 
 ```
 ![image](https://user-images.githubusercontent.com/49774897/230396752-3ef434ea-8e59-4e14-83dc-baa13e769a5c.png)
+
+
+### successHandler & failureHandler
+
+SimpleUrlAuthenticationSuccessHandler & SimpleUrlAuthenticationFailureHandler를 상속 받아서 구현
+
+SecurityFilterChain option에 successHandler, failureHandler 등록 
+
+```java
+    @Bean
+    public SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
+        http
+			.authorizeHttpRequests()
+            .requestMatchers("/api/v1/auth/**").permitAll()
+            .requestMatchers("/swagger-ui/**").permitAll()
+            .requestMatchers("/v3/api-docs/**").permitAll()
+            .anyRequest().authenticated().and()
+            .formLogin()
+            .successHandler(authSuccessHandler)
+            .failureHandler(authFailureHandler)
+            .and()
+            .csrf().disable()
+            .headers()
+            .frameOptions().sameOrigin()
+            ;
+		
+        return http.build();
+    }
+```
