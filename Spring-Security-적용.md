@@ -195,3 +195,9 @@ SecurityFilterChain option에 successHandler, failureHandler 등록
         return http.build();
     }
 ```
+
+### login & logout 
+
+기본 제공하는 http://localhost:8080/login, http://localhost:8080/logout 사용
+
+![image](https://user-images.githubusercontent.com/49774897/230613393-c09eea97-4c68-405b-a150-d86ec9186c45.png)
