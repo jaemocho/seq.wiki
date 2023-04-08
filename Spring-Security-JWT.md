@@ -69,7 +69,11 @@ public class SequrityConfig {
             .addFilterBefore(new JWTAuthenticationFilter(jwtProvider)
                         , UsernamePasswordAuthenticationFilter.class)
             
-            
+            // 상세한 인증/인가 관련 핸들링이 필요할 때 작성
+            // .exceptionHandling()
+            // .authenticationEntryPoint(jwtAuthenticationEntryPoint) // 인증 실패 시 핸들링 implements AuthenticationEntryPoint 
+            // .accessDeniedHandler(jwtAccessDeniedHandler) // 인가 실패 시 핸들링 implements AccessDeniedHandler 
+
             ;
 		
         return http.build();
