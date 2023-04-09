@@ -316,3 +316,13 @@ public class UserController {
     }
 }
 ```
+
+### login 및 인증 처리
+
+- login 
+
+![image](https://user-images.githubusercontent.com/49774897/230772099-6835482f-2a3f-4914-a7ef-1eaa7938f8ce.png)
+
+- 인증 처리 
+
+![image](https://user-images.githubusercontent.com/49774897/230772175-2ddd3342-bd99-4f5c-9093-1e68e56788a0.png)
