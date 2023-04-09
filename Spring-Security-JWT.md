@@ -286,10 +286,6 @@ public class CorsConfig {
         // authenticationToken 의 user/password 정보로 인증을 진행 문제 없으면 authentication 을 반환 
         Authentication authentication = authenticationManagerBuilder.getObject().authenticate(authenticationToken);
 
-        // 인증 완료 후 authentication 등록 
-        // 권한을 관리하려는 목적이 없으면 등록하지 않아도 상관 없음 
-        SecurityContextHolder.getContext().setAuthentication(authentication);
-        
         return jwtProvider.createToken(authentication);
 
     }
