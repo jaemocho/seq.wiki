@@ -326,3 +326,16 @@ public class UserController {
 - 인증 처리 
 
 ![image](https://user-images.githubusercontent.com/49774897/230772175-2ddd3342-bd99-4f5c-9093-1e68e56788a0.png)
+
+
+### Refresh Token 적용 후 login 및 인증 처리
+
+- login 
+
+![image](https://user-images.githubusercontent.com/49774897/231060565-fa5617d2-1548-4d4e-99dc-2afe7f83ce12.png)
+
+- 인증 처리
+
+![image](https://user-images.githubusercontent.com/49774897/231060916-ac8d94d4-01ba-426d-85cc-d9f39d3a8437.png)
+
+
