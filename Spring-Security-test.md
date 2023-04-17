@@ -1,3 +1,12 @@
+### @WithSecurityContext를 이용한 test 진행 
+
+- 공식 문서 
+https://docs.spring.io/spring-security/site/docs/4.2.x/reference/html/test-method.html
+
+ Custom Annotation 만들어서 Authentication 객체를 바인딩
+
+ Authentication token 생성 후 SecurityContext에 추가 
+
 ### Custom Annotation 생성 
 ```java
 import java.lang.annotation.Retention;
